@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Implementation-Title: RESTFULL_Bookstore_API
+Implementation-Version: 1.1
+Built-By: ANIL
+Implementation-Vendor-Id: com.example
+Build-Jdk: 1.8.0_202
+Implementation-URL: 
+Created-By: Maven Integration for Eclipse
+
